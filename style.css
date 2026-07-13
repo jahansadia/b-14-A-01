@@ -1,0 +1,96 @@
+/* =====================
+   RESET
+===================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+}
+
+/* =====================
+   NAVBAR
+===================== */
+
+.navbar{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+    padding:20px 0;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo img{
+    width:170px;
+}
+
+.nav-links{
+    display:flex;
+    list-style:none;
+    gap:30px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:#222;
+    font-weight:600;
+}
+
+.btn{
+    background:#4f46e5;
+    color:white;
+    border:none;
+    padding:14px 28px;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+/* =====================
+   HERO
+===================== */
+
+.hero{
+
+    height:90vh;
+
+    background:
+    linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+    url("assets/banner.jpg");
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+}
+
+.overlay{
+    max-width:800px;
+}
+
+.overlay h1{
+    color:white;
+    font-size:72px;
+    margin-bottom:20px;
+}
+
+.overlay em{
+    font-style:italic;
+}
+
+.overlay p{
+    color:#ddd;
+    font-size:18px;
+    line-height:1.8;
+    margin-bottom:30px;
+}

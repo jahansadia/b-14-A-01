@@ -184,10 +184,15 @@ PRICING
     margin:100px auto;
     text-align:center;
 }
+.pricing h2{
+    font-size:54px;
+    margin-bottom:10px;
+}
 
 .subtitle{
     color:#666;
-    margin:15px 0 50px;
+    font-size:16px;
+    margin:12px 0 60px;
 }
 
 .price-container{
@@ -198,9 +203,10 @@ PRICING
 
 .price-card{
     background:#fff;
-    padding:35px;
+    padding:40px;
+    min-height:500px;
     border-radius:16px;
-    box-shadow:0 5px 15px rgba(0,0,0,.1);
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
 }
 
 .price-card ul{
@@ -213,8 +219,9 @@ PRICING
     margin:12px 0;
 }
 
+
 .featured{
-    background:#4f46e5;
+    background:#0f172a;
     color:white;
 }
 
@@ -226,6 +233,9 @@ PRICING
     border-radius:8px;
     cursor:pointer;
 }
+.price-card button{
+    width:100%;
+}
 
 /* =====================
 FOOTER
@@ -233,8 +243,7 @@ FOOTER
 
 footer{
     background:#111827;
-    color:white;
-    padding:50px 10%;
+    padding:50px 8%;
 }
 
 .footer-top{
@@ -244,27 +253,53 @@ footer{
 }
 
 .footer-logo img{
-    width:180px;
+    width:170px;
 }
 
 .social-icons{
     display:flex;
-    gap:20px;
+    gap:18px;
 }
 
 .social-icons a{
-    color:white;
+    color:#fff;
     font-size:22px;
+    text-decoration:none;
 }
 
 footer hr{
-    margin:30px 0;
-    border:.5px solid #444;
+    margin:35px 0 25px;
+    border:none;
+    border-top:1px solid #374151;
 }
 
-footer p{
-    text-align:center;
+.footer-bottom{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
 }
+
+.footer-bottom p{
+    color:#9ca3af;
+    font-size:14px;
+}
+
+.footer-links{
+    display:flex;
+    gap:30px;
+}
+
+.footer-links a{
+    color:#9ca3af;
+    text-decoration:none;
+    font-size:14px;
+}
+
+.footer-links a:hover,
+.social-icons a:hover{
+    color:#ffffff;
+}
+
 
 /* =====================
 RESPONSIVE
@@ -298,5 +333,18 @@ RESPONSIVE
     flex-direction:column;
     gap:20px;
 }
+.footer-top,
+.footer-bottom{
+    flex-direction:column;
+    gap:20px;
+    text-align:center;
+}
+
+.footer-links{
+    flex-direction:column;
+    gap:10px;
+}
+
 
 }
+
